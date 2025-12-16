@@ -1,0 +1,5 @@
+{
+  "name": "Game Stats Radar",
+  "description": "A high-fidelity recreation of a MOBA game post-match stats radar chart comparing individual performance vs team average.",
+  "requestFramePermissions": []
+}
