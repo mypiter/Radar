@@ -1,0 +1,8 @@
+# wrangler.toml
+name = "game-stats-radar"  # 自定义Cloudflare Worker/Pages项目名
+compatibility_date = "2025-12-17"  # 兼容日期，填当前日期即可
+# 指定静态资产目录（Vite构建的dist文件夹）
+assets = { directory = "./dist" }
+# 可选：如果需要部署到Cloudflare Pages，可追加以下配置
+# main = ""  # 无Worker脚本时留空
+# pages_build_output_dir = "./dist"
