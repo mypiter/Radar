@@ -20,30 +20,30 @@ interface Series {
 // --- Initial Data ---
 
 const INITIAL_AXES: Axis[] = [
-  { id: 1, label: '系统层面设计', displayValue: '15', max: 100 },
+  { id: 1, label: '设计', displayValue: '15', max: 100 },
   { id: 2, label: '气源', displayValue: '10', max: 100 },
-  { id: 3, label: '控制器改进', displayValue: '65', max: 100 },
-  { id: 4, label: '气体用户优化', displayValue: '70', max: 100 },
-  { id: 5, label: '储气罐', displayValue: '45', max: 100 },
-  { id: 6, label: '气管及管路布局', displayValue: '25', max: 100 },
+  { id: 3, label: '控制', displayValue: '65', max: 100 },
+  { id: 4, label: '气体', displayValue: '70', max: 100 },
+  { id: 5, label: '储气', displayValue: '45', max: 100 },
+  { id: 6, label: '气管', displayValue: '25', max: 100 },
 ];
 
 const INITIAL_SERIES: Series[] = [
   {
     id: 's1',
-    name: '唐群',
+    name: '唐家',
     color: '#2EC7D6', // Cyan
     data: [0.15, 0.10, 0.65, 0.70, 0.45, 0.25],
   },
   {
     id: 's2',
-    name: '安闻',
+    name: '安家',
     color: '#8B5CF6', // Purple
     data: [0.05, 0.05, 0.30, 0.10, 0.45, 0.35],
   },
   {
     id: 's3',
-    name: '比亚迪',
+    name: '迪迦',
     color: '#F0655E', // Red
     data: [0.68, 0.10, 0.75, 0.10, 0.10, 0.40],
   },
